@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#49392D" />
+  <circle cx="32" cy="32" r="27" stroke="#B59A68" stroke-width="2" stroke-opacity="0.85" />
+  <!-- Two Tea Leaves -->
+  <path
+    d="M31.5 23.5C31.5 18.8 35.2 15 39.8 14.4C39.4 19.4 36.1 23.1 31.5 23.5Z"
+    fill="#B59A68"
+    fill-opacity="0.35"
+    stroke="#B59A68"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M31.1 23.7C27.1 23.3 23.9 20.2 23.5 16.2C27.5 16.8 30.7 19.9 31.1 23.7Z"
+    fill="#B59A68"
+    fill-opacity="0.35"
+    stroke="#B59A68"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <!-- Teacup Body (filled warm amber-ivory) -->
+  <path
+    d="M17 30H42C42 39 36.2 45 29.5 45C22.8 45 17 39 17 30Z"
+    fill="#FFFDF9"
+    fill-opacity="0.14"
+    stroke="#FFFDF9"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <!-- Teacup Handle -->
+  <path
+    d="M42 32H45.2C48 32 50 33.9 50 36.3C50 38.7 48 40.6 45.2 40.6H40.3"
+    stroke="#FFFDF9"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <!-- Saucer -->
+  <path
+    d="M13.5 49.5H45.5"
+    stroke="#B59A68"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+</svg>
