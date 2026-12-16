@@ -44,10 +44,13 @@ export default function EncyclopediaPage({
     <div className="bg-[#F8F5EF] pt-28 pb-24">
       <section className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center">
+          <p className="font-script text-lg text-[#B59A68]">
+            World Tea Index
+          </p>
           <p className="font-display text-xs tracking-[0.34em] text-[#B59A68]">
             TEA ENCYCLOPEDIA
           </p>
-          <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-medium tracking-wider text-[#49392D]">
+          <h1 className="mt-3 font-retro-cute text-3xl sm:text-4xl lg:text-5xl font-medium tracking-wider text-[#49392D]">
             世界の紅茶図鑑
           </h1>
           <TeaLeafDivider className="mt-5" />

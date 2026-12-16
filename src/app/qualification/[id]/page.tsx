@@ -56,7 +56,7 @@ async function QualificationDetailContent({
         {/* Header Card */}
         <div className="border border-[#E8E0D4] bg-[#FFFDF9] p-7 sm:p-11 rounded-[2px]">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <span className="border border-[#B59A68] px-3 py-1 text-xs tracking-wider text-[#49392D]">
+            <span className="font-maru border border-[#B59A68] px-3 py-1 text-xs tracking-wider text-[#49392D]">
               {qual.qualificationType}
             </span>
             <span className="inline-flex items-center gap-1.5 text-xs text-[#82796D]">
@@ -65,7 +65,7 @@ async function QualificationDetailContent({
             </span>
           </div>
 
-          <h1 className="mt-5 text-3xl sm:text-4xl font-medium text-[#49392D]">
+          <h1 className="mt-5 font-retro-cute text-3xl sm:text-4xl font-medium text-[#49392D]">
             {qual.nameJa}
           </h1>
           <p className="mt-2 font-display text-base sm:text-lg italic tracking-wider text-[#82796D]">

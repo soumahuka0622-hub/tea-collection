@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Shippori_Mincho } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Kiwi_Maru,
+  Parisienne,
+  Shippori_Mincho,
+  Zen_Maru_Gothic,
+} from "next/font/google";
 import "./globals.css";
 import { FavoritesProvider } from "@/context/FavoritesContext";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { TeaAmbienceEffect } from "@/components/TeaAmbienceEffect";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -17,6 +24,27 @@ const shipporiMincho = Shippori_Mincho({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-serif-jp",
+  display: "swap",
+});
+
+const kiwiMaru = Kiwi_Maru({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-kiwi-maru",
+  display: "swap",
+});
+
+const zenMaruGothic = Zen_Maru_Gothic({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-zen-maru",
+  display: "swap",
+});
+
+const parisienne = Parisienne({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-parisienne",
   display: "swap",
 });
 
@@ -48,10 +76,11 @@ export default function RootLayout({
   return (
     <html
       lang="ja"
-      className={`${cormorant.variable} ${shipporiMincho.variable} h-full`}
+      className={`${cormorant.variable} ${shipporiMincho.variable} ${kiwiMaru.variable} ${zenMaruGothic.variable} ${parisienne.variable} h-full`}
     >
       <body className="flex min-h-full flex-col bg-[#F8F5EF] text-[#39332D]">
         <FavoritesProvider>
+          <TeaAmbienceEffect />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />

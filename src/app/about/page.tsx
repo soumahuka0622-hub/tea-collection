@@ -113,10 +113,13 @@ export default function AboutPage() {
       <div className="mx-auto max-w-5xl px-6 lg:px-8">
         <div className="text-center">
           <TeaCrestIcon className="mx-auto h-10 w-10 text-[#B59A68]" />
-          <p className="mt-4 font-display text-xs tracking-[0.36em] text-[#B59A68]">
+          <p className="mt-4 font-script text-lg text-[#B59A68]">
+            Editorial Salon
+          </p>
+          <p className="font-display text-xs tracking-[0.36em] text-[#B59A68]">
             ABOUT TEA COLLECTION
           </p>
-          <h1 className="mt-3 text-3xl sm:text-4xl font-medium tracking-wider text-[#49392D]">
+          <h1 className="mt-3 font-retro-cute text-3xl sm:text-4xl font-medium tracking-wider text-[#49392D]">
             一杯の紅茶を、生涯の愉しみに。
           </h1>
           <TeaLeafDivider className="mt-5" />
@@ -137,7 +140,7 @@ export default function AboutPage() {
               <p className="font-display text-xs tracking-[0.26em] text-[#B59A68]">
                 PHILOSOPHY
               </p>
-              <h2 className="mt-2 text-2xl font-medium text-[#49392D]">
+              <h2 className="mt-2 font-retro-cute text-2xl font-medium text-[#49392D]">
                 世界の紅茶文化を静かに編纂する図鑑
               </h2>
               <div className="my-5 h-px w-14 bg-[#B59A68]" />

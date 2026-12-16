@@ -10,6 +10,7 @@ import { resolveTeaImageMap } from "@/lib/teaImagesServer";
 import { TeaCard } from "@/components/TeaCard";
 import { TeaCrestIcon, TeaLeafDivider } from "@/components/TeaBrandIcons";
 import { EditorialImage } from "@/components/EditorialImage";
+import { TeaLiquidWave, TeaSteamWisps } from "@/components/TeaLiquidWave";
 
 const TOP_ORIGINS_SHOWCASE = TEA_ORIGINS.slice(0, 6);
 
@@ -92,14 +93,17 @@ export default function HomePage() {
             <TeaCrestIcon className="h-7 w-7 sm:h-8 sm:w-8" />
             <span className="h-px w-8 sm:w-12 bg-[#B59A68]/60" />
           </div>
-          <p className="font-display text-xs sm:text-sm tracking-[0.42em] text-[#B59A68]">
+          <p className="font-script text-xl sm:text-2xl text-[#E8D5B2]/90">
+            Afternoon Tea Archive
+          </p>
+          <p className="mt-1 font-display text-xs sm:text-sm tracking-[0.42em] text-[#B59A68]">
             THE WORLD OF FINE TEA
           </p>
           <h1 className="mt-4 sm:mt-5 font-display text-4xl sm:text-6xl md:text-7xl font-medium tracking-[0.16em] sm:tracking-[0.18em] text-[#FFFDF9]">
             TEA COLLECTION
           </h1>
           <div className="mx-auto my-6 sm:my-7 h-px w-24 bg-[#B59A68]" />
-          <p className="text-base sm:text-xl tracking-[0.2em] sm:tracking-[0.22em] text-[#F8F5EF]">
+          <p className="font-retro-cute text-base sm:text-xl tracking-[0.16em] sm:tracking-[0.18em] text-[#F8F5EF]">
             世界の紅茶を知り、味わい、楽しむ。
           </p>
           <p className="mx-auto mt-4 sm:mt-5 max-w-xl text-xs sm:text-sm leading-relaxed tracking-wider text-[#E8E0D4]/90">
@@ -123,6 +127,8 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
+
+        <TeaSteamWisps />
 
         <a
           href="#introduction"
@@ -152,7 +158,7 @@ export default function HomePage() {
               <span className="mt-1 font-display text-[10px] tracking-[0.26em] text-[#E8E0D4]/80">
                 {pillar.en}
               </span>
-              <span className="mt-1 text-xs tracking-wider text-[#FFFDF9] transition-colors group-hover:text-[#B59A68]">
+              <span className="mt-1 font-maru text-xs tracking-wider text-[#FFFDF9] transition-colors group-hover:text-[#B59A68]">
                 {pillar.ja}
               </span>
             </Link>
@@ -167,7 +173,7 @@ export default function HomePage() {
             <p className="font-display text-xs tracking-[0.3em] text-[#B59A68]">
               INTRODUCTION
             </p>
-            <h2 className="mt-4 text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed tracking-wide text-[#49392D]">
+            <h2 className="mt-4 font-retro-cute text-2xl sm:text-3xl lg:text-4xl font-medium leading-relaxed tracking-wide text-[#49392D]">
               一杯の紅茶から、
               <br />
               世界を旅する。
@@ -215,10 +221,13 @@ export default function HomePage() {
       <section id="featured" className="scroll-mt-20 border-y border-[#E8E0D4] bg-[#FFFDF9] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="text-center">
+            <p className="font-script text-lg text-[#B59A68]">
+              Curated Selections
+            </p>
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               FEATURED TEA
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               世界を代表する珠玉の銘茶
             </h2>
             <TeaLeafDivider className="mt-5" />
@@ -256,7 +265,7 @@ export default function HomePage() {
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               TEA BY ORIGIN
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               産地から紅茶を巡る
             </h2>
           </div>
@@ -292,7 +301,7 @@ export default function HomePage() {
                       <Globe2 className="h-4 w-4 text-[#82796D] transition-colors group-hover:text-[#B59A68]" />
                     </div>
                   </div>
-                  <h3 className="mt-2 text-xl font-medium text-[#49392D]">
+                  <h3 className="mt-2 font-retro-cute text-xl font-medium text-[#49392D]">
                     {origin.nameJa}
                   </h3>
                   <p className="mt-3 text-xs leading-relaxed text-[#82796D]">
@@ -314,6 +323,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. TEA ENCYCLOPEDIA BANNER */}
+      <TeaLiquidWave className="-mb-px" />
       <section className="relative overflow-hidden border-y border-[#B59A68]/40 bg-[#49392D] text-[#FFFDF9]">
         <div className="mx-auto grid max-w-7xl items-center gap-10 sm:gap-12 px-6 py-16 sm:py-20 lg:grid-cols-12 lg:px-8 lg:py-24">
           <div className="lg:col-span-7">
@@ -323,7 +333,7 @@ export default function HomePage() {
             <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-medium tracking-[0.12em]">
               OVER {ALL_TEAS.length} FINE TEAS
             </h2>
-            <p className="mt-4 text-base sm:text-lg tracking-wider text-[#F8F5EF]">
+            <p className="mt-4 font-retro-cute text-base sm:text-lg tracking-wider text-[#F8F5EF]">
               {ALL_TEAS.length}種類以上の紅茶を、産地・香り・味わいから自在に検索
             </p>
             <p className="mt-4 max-w-2xl text-sm leading-[1.9] text-[#E8E0D4]/85">
@@ -357,7 +367,7 @@ export default function HomePage() {
                   <Link
                     key={item.label}
                     href={item.href}
-                    className="border border-[#E8E0D4]/25 bg-[#392C22]/80 px-3 py-1.5 text-xs tracking-wider text-[#E8E0D4] transition-colors hover:border-[#B59A68] hover:text-[#FFFDF9]"
+                    className="font-maru border border-[#E8E0D4]/25 bg-[#392C22]/80 px-3 py-1.5 text-xs tracking-wider text-[#E8E0D4] transition-colors hover:border-[#B59A68] hover:text-[#FFFDF9]"
                   >
                     {item.label}
                   </Link>
@@ -384,7 +394,7 @@ export default function HomePage() {
           <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
             TEA KNOWLEDGE
           </p>
-          <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+          <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
             紅茶を深く学び、極める
           </h2>
           <TeaLeafDivider className="mt-5" />
@@ -402,7 +412,7 @@ export default function HomePage() {
                 <BookOpen className="h-4 w-4" />
                 <span>TEA GUIDE</span>
               </div>
-              <h3 className="mt-3 text-xl sm:text-2xl font-medium text-[#49392D]">
+              <h3 className="mt-3 font-retro-cute text-xl sm:text-2xl font-medium text-[#49392D]">
                 紅茶の基礎知識・淹れ方・ペアリング
               </h3>
               <p className="mt-4 text-sm leading-[1.9] text-[#39332D]/85">
@@ -412,19 +422,19 @@ export default function HomePage() {
               <div className="mt-5 flex flex-wrap gap-2">
                 <Link
                   href="/guide#manufacturing-process"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   紅茶の製造工程
                 </Link>
                 <Link
                   href="/guide#brewing-straight-tea"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   ストレートティーの淹れ方
                 </Link>
                 <Link
                   href="/guide#brewing-milk-tea"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   ミルクティーの淹れ方
                 </Link>
@@ -452,7 +462,7 @@ export default function HomePage() {
                 <Award className="h-4 w-4" />
                 <span>TEA QUALIFICATION</span>
               </div>
-              <h3 className="mt-3 text-xl sm:text-2xl font-medium text-[#49392D]">
+              <h3 className="mt-3 font-retro-cute text-xl sm:text-2xl font-medium text-[#49392D]">
                 紅茶の資格・検定ガイド
               </h3>
               <p className="mt-4 text-sm leading-[1.9] text-[#39332D]/85">
@@ -462,19 +472,19 @@ export default function HomePage() {
               <div className="mt-5 flex flex-wrap gap-2">
                 <Link
                   href="/qualification/koucha-kentei"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   紅茶検定
                 </Link>
                 <Link
                   href="/qualification/tea-instructor"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   ティーインストラクター
                 </Link>
                 <Link
                   href="/qualification/tea-adviser"
-                  className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
+                  className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-1 text-[11px] text-[#49392D] transition-colors hover:border-[#B59A68]"
                 >
                   ティーアドバイザー
                 </Link>
@@ -501,13 +511,16 @@ export default function HomePage() {
       </section>
 
       {/* 7. SALON CLOSING INVITATION */}
-      <section className="border-t border-[#E8E0D4] bg-[#FFFDF9] py-16 sm:py-20">
+      <section className="relative border-t border-[#E8E0D4] bg-[#FFFDF9] py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <Sparkles className="mx-auto h-5 w-5 text-[#B59A68]" />
-          <p className="mt-3 font-display text-xs tracking-[0.34em] text-[#B59A68]">
+          <p className="mt-3 font-script text-lg text-[#B59A68]">
+            Salon Invitation
+          </p>
+          <p className="font-display text-xs tracking-[0.34em] text-[#B59A68]">
             YOUR PERSONAL TEA ARCHIVE
           </p>
-          <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+          <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
             お気に入りの一杯を、あなたの書庫へ。
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-[1.9] text-[#82796D]">

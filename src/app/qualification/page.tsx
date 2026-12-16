@@ -35,10 +35,13 @@ export default function QualificationPage() {
           aria-hidden="true"
         />
         <div className="relative z-10 mx-auto max-w-4xl px-6">
+          <p className="font-script text-xl text-[#E8D5B2]">
+            Academy &amp; Mastery
+          </p>
           <p className="font-display text-sm sm:text-base tracking-[0.38em] text-[#B59A68]">
             TEA QUALIFICATION
           </p>
-          <h1 className="mt-4 text-3xl sm:text-5xl font-medium tracking-[0.12em]">
+          <h1 className="mt-4 font-retro-cute text-3xl sm:text-5xl font-medium tracking-[0.12em]">
             紅茶の資格を学ぶ
           </h1>
           <div className="mx-auto my-6 h-px w-20 bg-[#B59A68]" />
@@ -62,7 +65,7 @@ export default function QualificationPage() {
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               QUALIFICATIONS LIST
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               主な紅茶の資格・検定一覧
             </h2>
             <TeaLeafDivider className="mt-5" />
@@ -78,7 +81,7 @@ export default function QualificationPage() {
                 className="flex flex-col border border-[#E8E0D4] bg-[#FFFDF9] p-7 rounded-[2px] transition-colors hover:border-[#B59A68]"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="border border-[#B59A68]/70 px-2.5 py-0.5 text-[11px] tracking-wider text-[#49392D]">
+                  <span className="font-maru border border-[#B59A68]/70 px-2.5 py-0.5 text-[11px] tracking-wider text-[#49392D]">
                     {qual.qualificationType.split("（")[0]}
                   </span>
                   <span className="font-display text-xs tracking-wider text-[#82796D]">
@@ -86,7 +89,7 @@ export default function QualificationPage() {
                   </span>
                 </div>
 
-                <h3 className="mt-4 text-xl font-medium leading-snug text-[#49392D]">
+                <h3 className="mt-4 font-retro-cute text-xl font-medium leading-snug text-[#49392D]">
                   {qual.nameJa}
                 </h3>
                 <p className="mt-1 font-display text-xs italic tracking-wider text-[#82796D]">
@@ -144,7 +147,7 @@ export default function QualificationPage() {
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               COMPARISON MATRIX
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               5大資格の特徴比較表
             </h2>
             <TeaLeafDivider className="mt-5" />
@@ -207,7 +210,7 @@ export default function QualificationPage() {
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               RECOMMENDATION BY PURPOSE
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               目的別おすすめ資格ガイド
             </h2>
             <TeaLeafDivider className="mt-5" />
@@ -229,7 +232,7 @@ export default function QualificationPage() {
                     <Compass className="h-4 w-4" />
                     <span>GOAL 0{index + 1}</span>
                   </div>
-                  <h3 className="mt-2 text-xl font-medium text-[#49392D]">
+                  <h3 className="mt-2 font-retro-cute text-xl font-medium text-[#49392D]">
                     {rec.goalTitle}
                   </h3>
                   <p className="mt-2 text-xs text-[#82796D]">
@@ -271,7 +274,7 @@ export default function QualificationPage() {
             <p className="font-display text-xs tracking-[0.32em] text-[#B59A68]">
               LEARNING ROADMAP
             </p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
+            <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium tracking-wider text-[#49392D]">
               初心者から資格取得までのロードマップ
             </h2>
             <TeaLeafDivider className="mt-5" />

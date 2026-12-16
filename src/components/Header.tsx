@@ -241,7 +241,7 @@ export function Header() {
                       key={kw}
                       type="button"
                       onClick={() => setSearchQuery(kw)}
-                      className="border border-[#E8E0D4] bg-[#F8F5EF] px-3 py-1 text-xs text-[#49392D] transition-colors hover:border-[#B59A68] hover:bg-[#FFFDF9]"
+                      className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-3 py-1 text-xs text-[#49392D] transition-colors hover:border-[#B59A68] hover:bg-[#FFFDF9]"
                     >
                       {kw}
                     </button>
@@ -311,7 +311,7 @@ export function Header() {
                     <span className="font-display text-sm tracking-[0.2em]">
                       {link.label}
                     </span>
-                    <span className="text-xs tracking-wider text-[#82796D]">
+                    <span className="font-maru text-xs tracking-wider text-[#82796D]">
                       {link.labelJa}
                     </span>
                   </Link>

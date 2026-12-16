@@ -26,10 +26,13 @@ export default function OriginPage() {
         />
         <div className="absolute inset-0 bg-[#1A130E]/55" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-4xl px-6">
+          <p className="font-script text-xl text-[#E8D5B2]">
+            World Tea Atlas
+          </p>
           <p className="font-display text-xs tracking-[0.36em] text-[#B59A68]">
             TEA ORIGIN
           </p>
-          <h1 className="mt-4 text-3xl sm:text-5xl font-medium tracking-wider">
+          <h1 className="mt-4 font-retro-cute text-3xl sm:text-5xl font-medium tracking-wider">
             世界の紅茶産地を巡る
           </h1>
           <div className="mx-auto my-6 h-px w-20 bg-[#B59A68]" />
@@ -50,7 +53,7 @@ export default function OriginPage() {
             <a
               key={origin.id}
               href={`#${origin.id}`}
-              className="border border-[#E8E0D4] bg-[#F8F5EF] px-3.5 py-1.5 text-xs tracking-wider text-[#49392D] transition-colors hover:border-[#B59A68] hover:bg-[#49392D] hover:text-[#FFFDF9]"
+              className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-3.5 py-1.5 text-xs tracking-wider text-[#49392D] transition-colors hover:border-[#B59A68] hover:bg-[#49392D] hover:text-[#FFFDF9]"
             >
               {origin.nameJa}
             </a>
@@ -93,7 +96,7 @@ export default function OriginPage() {
                     {String(idx + 1).padStart(2, "0")} — {origin.nameEn}
                   </span>
                 </div>
-                <h2 className="mt-2 text-2xl sm:text-3xl font-medium text-[#49392D]">
+                <h2 className="mt-2 font-retro-cute text-2xl sm:text-3xl font-medium text-[#49392D]">
                   {origin.nameJa}
                 </h2>
                 <p className="mt-2 text-sm text-[#82796D]">{origin.tagline}</p>

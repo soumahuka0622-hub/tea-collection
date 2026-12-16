@@ -20,6 +20,9 @@
   --color-border: var(--border);
   --font-sans: var(--font-serif-jp), "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-retro-cute: var(--font-kiwi-maru), "Kiwi Maru", var(--font-serif-jp), serif;
+  --font-maru: var(--font-zen-maru), "Zen Maru Gothic", sans-serif;
+  --font-script: var(--font-parisienne), "Parisienne", cursive;
 }
 
 html {
@@ -38,7 +41,125 @@ body {
   font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 }
 
+.font-retro-cute {
+  font-family: var(--font-kiwi-maru), "Kiwi Maru", var(--font-serif-jp), serif;
+}
+
+.font-maru {
+  font-family: var(--font-zen-maru), "Zen Maru Gothic", sans-serif;
+}
+
+.font-script {
+  font-family: var(--font-parisienne), "Parisienne", cursive;
+}
+
 ::selection {
   background-color: #B59A68;
   color: #FFFDF9;
+}
+
+/* Tea Leaf Drift & Liquid Ambience Animations */
+@keyframes teaLeafFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--leaf-opacity, 0.32);
+  }
+  50% {
+    transform: translate3d(var(--leaf-sway, 36px), 50vh, 0) rotate(170deg);
+    opacity: var(--leaf-opacity, 0.32);
+  }
+  90% {
+    opacity: var(--leaf-opacity, 0.32);
+  }
+  100% {
+    transform: translate3d(calc(var(--leaf-sway, 36px) * -0.6), 112vh, 0) rotate(340deg);
+    opacity: 0;
+  }
+}
+
+@keyframes teaRippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.8);
+    opacity: 0;
+  }
+}
+
+@keyframes teaLiquidDrift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-25%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes teaLiquidDriftReverse {
+  0% {
+    transform: translateX(-25%);
+  }
+  50% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-25%);
+  }
+}
+
+@keyframes teaSteamRise {
+  0% {
+    transform: translateY(16px) translateX(0) scaleX(0.95);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.36;
+  }
+  70% {
+    transform: translateY(-28px) translateX(10px) scaleX(1.08);
+    opacity: 0.22;
+  }
+  100% {
+    transform: translateY(-64px) translateX(-6px) scaleX(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-tea-leaf {
+  animation: teaLeafFall var(--leaf-duration, 18s) linear var(--leaf-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-tea-ripple {
+  animation: teaRippleExpand 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-tea-wave-slow {
+  animation: teaLiquidDrift 14s ease-in-out infinite;
+}
+
+.animate-tea-wave-reverse {
+  animation: teaLiquidDriftReverse 19s ease-in-out infinite;
+}
+
+.animate-tea-steam {
+  animation: teaSteamRise 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tea-leaf,
+  .animate-tea-ripple,
+  .animate-tea-wave-slow,
+  .animate-tea-wave-reverse,
+  .animate-tea-steam {
+    animation: none !important;
+  }
 }

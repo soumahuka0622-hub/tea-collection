@@ -210,7 +210,7 @@ export function EncyclopediaClient({
                       setSelectedCategory(category);
                       setCurrentPage(1);
                     }}
-                    className={`border px-3.5 py-2 text-xs tracking-wider transition-colors rounded-[2px] ${
+                    className={`font-maru border px-3.5 py-2 text-xs tracking-wider transition-colors rounded-[2px] ${
                       active
                         ? "border-[#49392D] bg-[#49392D] text-[#FFFDF9]"
                         : "border-[#E8E0D4] bg-[#F8F5EF] text-[#39332D] hover:border-[#B59A68]"

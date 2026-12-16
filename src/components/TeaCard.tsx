@@ -29,7 +29,7 @@ export function TeaCard({ tea, resolvedImage }: TeaCardProps) {
         <div className="absolute right-3 top-3 z-10">
           <FavoriteButton teaId={tea.id} teaName={tea.nameJa} variant="icon" />
         </div>
-        <span className="absolute bottom-3 left-3 border border-[#E8E0D4]/80 bg-[#FFFDF9]/95 px-2.5 py-0.5 text-[11px] tracking-[0.12em] text-[#49392D]">
+        <span className="font-maru absolute bottom-3 left-3 border border-[#E8E0D4]/80 bg-[#FFFDF9]/95 px-2.5 py-0.5 text-[11px] tracking-[0.12em] text-[#49392D]">
           {tea.country}
         </span>
       </div>
@@ -37,11 +37,11 @@ export function TeaCard({ tea, resolvedImage }: TeaCardProps) {
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="mb-1 flex items-center justify-between gap-2 text-[11px] tracking-[0.12em] text-[#82796D]">
           <span className="truncate">{tea.region}</span>
-          <span className="shrink-0 text-[#B59A68]">{tea.classification}</span>
+          <span className="font-maru shrink-0 text-[#B59A68]">{tea.classification}</span>
         </div>
 
         <Link href={`/encyclopedia/${tea.id}`} className="block">
-          <h3 className="text-lg font-medium leading-snug text-[#39332D] transition-colors group-hover:text-[#49392D]">
+          <h3 className="font-retro-cute text-lg font-medium leading-snug text-[#39332D] transition-colors group-hover:text-[#49392D]">
             {tea.nameJa}
           </h3>
           <p className="mt-0.5 font-display text-sm italic tracking-wide text-[#82796D]">
@@ -56,7 +56,7 @@ export function TeaCard({ tea, resolvedImage }: TeaCardProps) {
         </p>
 
         <div className="mt-auto pt-5 flex items-center justify-between border-t border-[#E8E0D4]/70">
-          <span className="text-xs tracking-wider text-[#82796D]">
+          <span className="font-maru text-xs tracking-wider text-[#82796D]">
             {tea.recommendedStyle.split("、")[0]}
           </span>
           <Link

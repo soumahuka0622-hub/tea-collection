@@ -127,15 +127,15 @@ async function TeaDetailContent({
 
           <div className="flex flex-col justify-center lg:col-span-7">
             <div className="flex flex-wrap items-center gap-2 text-[11px] tracking-[0.18em]">
-              <span className="border border-[#B59A68] px-2.5 py-0.5 text-[#49392D]">
+              <span className="font-maru border border-[#B59A68] px-2.5 py-0.5 text-[#49392D]">
                 {tea.category}
               </span>
-              <span className="border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-0.5 text-[#82796D]">
+              <span className="font-maru border border-[#E8E0D4] bg-[#F8F5EF] px-2.5 py-0.5 text-[#82796D]">
                 {tea.classification}
               </span>
             </div>
 
-            <h1 className="mt-4 text-3xl sm:text-4xl font-medium leading-tight text-[#49392D]">
+            <h1 className="mt-4 font-retro-cute text-3xl sm:text-4xl font-medium leading-tight text-[#49392D]">
               {tea.nameJa}
             </h1>
             <p className="mt-2 font-display text-lg sm:text-xl italic tracking-wide text-[#82796D]">
@@ -250,7 +250,7 @@ async function TeaDetailContent({
               <p className="font-display text-xs tracking-[0.28em] text-[#B59A68]">
                 RELATED TEAS
               </p>
-              <h2 className="mt-2 text-2xl font-medium text-[#49392D]">
+              <h2 className="mt-2 font-retro-cute text-2xl font-medium text-[#49392D]">
                 あわせて辿りたい関連銘柄
               </h2>
               <TeaLeafDivider className="mt-4" />

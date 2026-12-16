@@ -26,10 +26,13 @@ export default function GuidePage() {
         />
         <div className="absolute inset-0 bg-[#1A130E]/60" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-4xl px-6">
+          <p className="font-script text-xl text-[#E8D5B2]">
+            Tea Salon Stories
+          </p>
           <p className="font-display text-xs tracking-[0.36em] text-[#B59A68]">
             TEA GUIDE
           </p>
-          <h1 className="mt-4 text-3xl sm:text-5xl font-medium tracking-wider">
+          <h1 className="mt-4 font-retro-cute text-3xl sm:text-5xl font-medium tracking-wider">
             紅茶を味わい尽くすための10章
           </h1>
           <div className="mx-auto my-6 h-px w-20 bg-[#B59A68]" />
@@ -63,7 +66,7 @@ export default function GuidePage() {
                         <span className="font-display text-xs tracking-wider text-[#B59A68]">
                           {article.number}
                         </span>
-                        <span className="text-[#39332D] group-hover:text-[#B59A68]">
+                        <span className="font-maru text-[#39332D] group-hover:text-[#B59A68]">
                           {article.titleJa}
                         </span>
                       </a>
@@ -105,7 +108,7 @@ export default function GuidePage() {
                   </span>
                 </div>
 
-                <h2 className="mt-3 text-2xl sm:text-3xl font-medium text-[#49392D]">
+                <h2 className="mt-3 font-retro-cute text-2xl sm:text-3xl font-medium text-[#49392D]">
                   {article.titleJa}
                 </h2>
                 <p className="mt-4 border-l-2 border-[#B59A68] pl-4 text-sm sm:text-base leading-[1.85] text-[#49392D]/90">
